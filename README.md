@@ -1,6 +1,6 @@
 # restriction-digestion-simulator-for-Ecor1-enzyme #
 - 4th mini project of my learning journey!
-- this project entails restriction enzyme simulator using restriction site recognition by a Ecor1 and then digestion/cutting at specific recognition sites along with fragment generation.
+- this project entails restriction enzyme simulation using restriction site recognition by a Ecor1 and then digestion/cutting at specific recognition sites along with fragment generation.
 # FEATURES #
 1. takes in sequence FASTA file.
 2. cleans and parses it.
